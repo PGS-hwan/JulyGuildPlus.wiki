@@ -1,6 +1,6 @@
 # JulyGuildPlus Wiki
 
-![Main](https://github.com/PGS-hwan/JulyGuildPlus/blob/main/docs/assets/Main.png)
+![JulyGuildPlus](https://github.com/PGS-hwan/JulyGuildPlus/blob/main/docs/assets/JulyGuildPlus.png)
 
 欢迎来到 **JulyGuildPlus** 插件文档。这是一个功能强大的 Minecraft 公会插件，支持多种经济插件和丰富的自定义选项。
 
